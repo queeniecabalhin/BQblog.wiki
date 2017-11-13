@@ -1,12 +1,17 @@
-<!DOCTYPE html>
+`!DOCTYPE html`
 <html>
 <head>
-  <title>BQblog</title>
+  <title>Trailers</title>
+
+
 </head>
 <body>
-<h1>BQblog</h1>
-<h2></h2>
-  <h3></h3>
-<p></p>
+  <div class=="main">
+    <h1>Movie Trailers</h1>
+  <h3>Official Trailer of Pitch Perfect 3.</h3>
+  <video width="300" height="270" controls>
+    <source src="https://youtu.be/aVsOXRgjeeU" type="video">
+  </video>
+    </div>
 </body>
 </html>
