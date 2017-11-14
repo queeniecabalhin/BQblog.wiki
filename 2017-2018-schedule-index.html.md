@@ -7,23 +7,25 @@
 </head>
 <body>
   <div class="container">
-  <h1>December 21, 2017</h1>
+  <h1>2018 Schedule.</h1>
+<p>Official theatrical release schedule for all upcoming films in the year 2018.<p>
+  <h3>December 21, 2017</h3>
 <ul>
   <li>Pitch Perfect 3</li>
 </ul>
-  <h1>November 10, 2017</h1>
+  <h3>November 10, 2017</h3>
 <ul>
   <li>Daddy's Home 2</li>
 </ul>
-  <h1>June 14, 2018</h1>
+  <h3>June 14, 2018</h3>
 <ul>
   <li>Incredibles 2</li>
 </ul>
-  <h1>May 31, 2018</h1>
+  <h3>May 31, 2018</h3>
 <ul>
   <li>Deadpool 2</li>
 </ul>
-  <h1>February 9, 2018</h1>
+  <h3>February 9, 2018</h3>
 <ul>
   <li>Black Panther</li>
 </ul>
