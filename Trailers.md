@@ -13,7 +13,7 @@
   <video width="450" height="270" controls>
     <source src="https://youtu.be/aVsOXRgjeeU" type="video">
   </video>
-  <h3>Official Trailer of daddy's Home 2.</h3>
+  <h3>Official Trailer of Daddy's Home 2.</h3>
   <p>Father and stepfather Dusty and Brad join forces to make Christmastime perfect for the children. Their newfound partnership soon gets put to the test when Dusty's old-school, macho dad and Brad's gentle father arrive to turn the holiday upside down. After a sudden change in plans, the four men decide to take the kids to a luxury resort for a fun-filled getaway that turns into a hilariously chaotic adventure.</p>
   <video width="450" height="270" controls>
     <source src="https://youtu.be/p8shgJX14HQ" type=video>
