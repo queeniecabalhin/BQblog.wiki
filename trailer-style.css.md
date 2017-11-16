@@ -3,38 +3,50 @@ html, body {
   margin: 0;
   width: 100%;
   height: 100%;
+
+}
+
+body {
+  font-family: 'Arial', monospace,;
+  font-weight: 100;
+  font-size: 18px;
 }
 
 h1 {
-  font-size: 55px;
-  font-family: arial;
+  font-size: 60px;
+  font-family: algerian;
   color:rgb(200,10,50);
   text-align: center;
+  border: 30px solid black;
+  margin-top: 5px;
+  margin-bottom: 17px;
+  text-transform: uppercase;
 }
 
 p {
-  font-size: 17.5px;
+  font-family: fantasy;
+  font-size: 18px;
+  background-color: yellow;
+  margin-top: 10px;;
+  margin-bottom: 20px;
+  text-decoration: inherit;
+  display: block;
 }
 
-h3 {
-  text-align: left;
-  font-family: sans-serif;
-  font-size: 26px;
-  color: rgb(255, 0, 0);
+h2 {
+  text-align: center;
+  font-family: italic;
+  font-size:35px;
+  color: rgb(50, 50, 150);
+  text-transform: uppercase
 }
 
-div {
-  padding-right: 350px;
-  height: 100%;
-  width: 100%;
-}
-
-video {
-  background-color: #000000;
-  border: 3.0px solid black;
-}
-
-.main {
-  padding-left: 50px;
-  min-width: 60%;
+iframe {
+  background-color:rgb(50, 50, 75);
+  border: 5px solid black;
+  margin-top: 5;
+  margin-bottom: 45px;
+  text-align: center;
+  padding: 30px;
+  display: inline-block;
 }
