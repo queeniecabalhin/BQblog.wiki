@@ -50,3 +50,7 @@ iframe {
   padding: 30px;
   display: inline-block;
 }
+
+#trailers {
+text-align: center;
+}
