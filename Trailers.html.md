@@ -6,6 +6,7 @@
     <link rel="stylesheet" type="text/css" href="trailer.css">
   </head>
   <body>
+   <div class="trailers">
   <h1>Movie Trailers</h1>
     <h2>Official Trailer of Pitch Perfect 3.</h2>
   <p><strong>After the college graduation, The Barden Bellas are struggling with their own lives  and jobs until former member Aubrey (<em>Anna Camp</em>) comes up with a plan to reunite the girls for one last chance to perform on tour in Europe.<br /> However, the girls must face the obstacle that their apparent competition comes with actual musical instruments.</strong></p>
@@ -22,5 +23,6 @@
     <h2>Official Trailer of Black Panther.</h2>
   <p><strong>Black Panther (<em>Chadwick Bozeman</em>) springs into action when an old enemy threatens the fate of his nation and the world.</strong></p>
   <iframe width="450" height="270" src="https://www.youtube.com/embed/iSwppsDP7jM" frameborder="0" allowfullscreen></iframe>
+    </div>
 </body>
 </html>
