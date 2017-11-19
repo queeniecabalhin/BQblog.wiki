@@ -1,6 +1,6 @@
 html,body {
 
-  background-color: white;
+  background-color: lightblue;
 
 }
 
@@ -10,7 +10,7 @@ h1{
 
   text-align: center;
 
-  background-color: lightblue;
+  background-color: white;
 
   border: 10px solid darkblue;
 
