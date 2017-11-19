@@ -50,24 +50,6 @@ p {
 
   font-family: fantasy;
 
-  font-size: 18px;
-
-  background-color: yellow;
-
-  margin-top: 10px;;
-
-  margin-bottom: 20px;
-
-  text-decoration: inherit;
-
-  display: block;
-
-}
-
-p {
-
-  font-family: fantasy;
-
   background-color: lightblue;
 
   margin: 15px 12.4%;
@@ -104,9 +86,9 @@ p {
 
 iframe {
 
-  height: 400px;
+  height: 200px;
 
-  width: 65%;
+  width: 25%;
 
   background-color:rgb(50, 50, 75);
 
@@ -114,6 +96,6 @@ iframe {
 
   margin-top: 5;
 
-  margin-bottom: 45px;
+  margin-bottom: 15px;
 
 }
