@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+!DOCTYPE html>
 <html>
  <head>
    <title>Trailer</title>
@@ -16,7 +16,7 @@ Directing this time is Trish Sie, of <em>Step Up All In</em> previously, bringin
 <br/>
 <br/>
   <center><img src="https://images-na.ssl-images-amazon.com/images/M/MV5BNjEyMjk4NTE1NV5BMl5BanBnXkFtZTgwOTgzNzA3MjI@._V1_SY1000_CR0,0,631,1000_AL_.jpg"/></center>
-  <p>After the college graduation, The Barden Bellas are struggling with their own lives  and jobs until former member Aubrey (<em>Anna Camp</em>) comes up with a plan to reunite the girls for one last chance to perform on tour in Europe.<br /> However, the girls must face the obstacle that their apparent competition comes with actual musical instruments.<em>Pitch Perfect 3>/em> is directed by filmmaker <a href="http://www.imdb.com/name/nm2586324/" style="text-decoration: none">Trish Sie</a>, of the film <em>Step Up All In</em> previously, as well as numerous shorts and music videos.<br/> The screenplay is written by Kay Cannon <em>(Pitch Perfect 1 and 2, "30 Rock", "Girlboss")</em>. Universal will release <em>Pitch Perfect 3</em> in theaters everywhere starting <strong>December 22nd<strong> during the holidays.</p>
+  <p>After the college graduation, The Barden Bellas are struggling with their own lives  and jobs until former member Aubrey (<em>Anna Camp</em>) comes up with a plan to reunite the girls for one last chance to perform on tour in Europe.<br /> However, the girls must face the obstacle that their apparent competition comes with actual musical instruments.<em>Pitch Perfect 3>/em> is directed by filmmaker <a href="http://www.imdb.com/name/nm2586324/" style="text-decoration: none">Trish Sie</a>, of the film <em>Step Up All In</em> previously, as well as numerous shorts and music videos.<br/> The screenplay is written by Kay Cannon <em>(Pitch Perfect 1 and 2, "30 Rock", "Girlboss")</em>. Universal will release <em>Pitch Perfect 3</em> in theaters everywhere starting <strong><a href="2018schedule.html">December 21st</a><strong> during the holidays.</p>
 <br/>
 </div>
   </body>
