@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Yourname's TEJ20 exam</title>
+    <meta charset="utf-8"/>
+    <link rel="stylesheet" type="text/css" href="TEJ20examstyle.css">
+  </head>
+ <body>
+ <p> My favorite famous person is Jung Yong Hwa, he's a singerand actor in Korea. He has a movie called Heartstring and he's one of the main character.</p>
+ <img src="http://i61.tinypic.com/1zmf7dt.jpg"/>
