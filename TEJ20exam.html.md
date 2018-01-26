@@ -7,4 +7,5 @@
   </head>
  <body>
  <p> My favorite famous person is Jung Yong Hwa, he's a singerand actor in Korea. He has a movie called Heartstring and he's one of the main character.</p>
- <img src="http://i61.tinypic.com/1zmf7dt.jpg"/>
+ <a href="https://en.wikipedia.org/wiki/Jung_Yong-hwa" style="text-decoration: none"><img src="http://i61.tinypic.com/1zmf7dt.jpg"/></a>
+ 
