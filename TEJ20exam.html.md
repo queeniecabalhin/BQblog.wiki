@@ -10,6 +10,8 @@
  <center><a href="https://en.wikipedia.org/wiki/Jung_Yong-hwa" style="text-decoration: none"><img src="http://i61.tinypic.com/1zmf7dt.jpg"/></a>
  </center> </p>
 <div class="subjects"></div>
+<div>
+<p>
 <h3>My favourite 3 subjects</h3>
 <ul> 
  <li>
@@ -22,3 +24,5 @@
  COMPUTER TECHNOLOGY
  </li>
 </ul>
+</p>
+</div>
